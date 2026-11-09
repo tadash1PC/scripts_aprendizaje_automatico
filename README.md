@@ -31,9 +31,12 @@ Python_MNIST.py — Red neuronal convolucional (CNN) en PyTorch para reconocimie
 - **_Otros_**
 Tarea06.py, practica 1.py, practica 2.py, practica 4.py — Ejercicios y prácticas complementarias del curso.
 
+- **_Proyecto: Web scraping de perfumes_**
+perfumes_scraping/ — Scraper de Parfumo (requests + BeautifulSoup) y análisis de los 100 perfumes más populares para hombre y para mujer: marcas, familias olfativas, notas de salida/corazón/fondo, estacionalidad y ocasión de uso estimadas, y agrupación de estilos con K-Means.
+
 **TECNOLOGÍAS UTILIZADAS**
 - _Lenguaje_: Python
-- _Librerías_: pandas, NumPy, scikit-learn, PyTorch, Prophet, mlxtend (Apriori)
+- _Librerías_: pandas, NumPy, scikit-learn, PyTorch, Prophet, mlxtend (Apriori), requests, BeautifulSoup
 - _Herramientas_: Jupyter Notebook, VS Code, Git/GitHub
 
 **HABILIDADES DEMOSTRADAS**
@@ -45,6 +48,7 @@ Tarea06.py, practica 1.py, practica 2.py, practica 4.py — Ejercicios y prácti
 - Modelado de series de tiempo (Prophet)
 - Fundamentos de NLP (TF-IDF, análisis de sentimiento)
 - Deep learning con redes convolucionales (PyTorch)
+- Web scraping responsable (robots.txt, pausas, caché) y análisis exploratorio
 
 **CONTACTO**
 - Linkedin: https://www.linkedin.com/in/jesus-antonio-prieto-064122349/

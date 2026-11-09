@@ -1,0 +1,5 @@
+# Caché de HTML descargado (no se versiona: contenido de terceros)
+data/cache/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
