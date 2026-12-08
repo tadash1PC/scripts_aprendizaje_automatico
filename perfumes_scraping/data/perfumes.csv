@@ -1,0 +1,201 @@
+perfume_id,url,name,brand,year,concentration,gender,rating,rating_count,review_count,scent_type,scent_score,longevity_score,sillage_score,bottle_score,rank_men,rank_women
+Louis_Vuitton/imagination,https://www.parfumo.com/Perfumes/Louis_Vuitton/imagination,Imagination,Louis Vuitton,2021.0,,men,8.9,10141,853,fresh-citrusy,8.9,7.7,7.6,8.6,1.0,
+Parfums_de_Marly/Layton,https://www.parfumo.com/Perfumes/Parfums_de_Marly/Layton,Layton,Parfums de Marly,2016.0,,men,8.6,9446,606,sweet-spicy,8.6,8.2,8.0,8.4,2.0,
+Dior/Dior_Homme_Intense_2011,https://www.parfumo.com/Perfumes/Dior/Dior_Homme_Intense_2011,Dior Homme Intense,Dior,2011.0,,men,8.5,9082,522,powdery-sweet,8.5,8.2,7.9,8.2,3.0,
+Creed/aventus,https://www.parfumo.com/Perfumes/Creed/aventus,Aventus,Creed,2010.0,,men,8.4,8825,632,fresh-fruity,8.4,7.3,7.3,7.7,4.0,
+Prada/L_Homme,https://www.parfumo.com/Perfumes/Prada/L_Homme,L'Homme,Prada,2016.0,,men,8.4,8186,513,powdery-fresh,8.4,7.4,7.0,8.1,5.0,
+Amouage/Reflection_Man,https://www.parfumo.com/Perfumes/Amouage/Reflection_Man,Reflection Man,Amouage,2007.0,,men,8.6,6745,459,floral-fresh,8.6,8.0,7.7,8.6,6.0,
+Viktor_Rolf/Spicebomb_Extreme,https://www.parfumo.com/Perfumes/Viktor_Rolf/Spicebomb_Extreme,Spicebomb Extreme,Viktor & Rolf,2015.0,,men,8.4,6820,367,spicy-sweet,8.4,8.4,8.2,8.1,7.0,
+Jean_Paul_Gaultier/le-male-le-parfum,https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/le-male-le-parfum,Le Mâle Le Parfum,Jean Paul Gaultier,2020.0,,men,8.4,5880,270,sweet-spicy,8.4,8.0,7.7,8.2,8.0,
+Parfums_de_Marly/althair,https://www.parfumo.com/Perfumes/Parfums_de_Marly/althair,Althaïr,Parfums de Marly,2023.0,,men,8.4,5559,363,sweet-gourmand,8.4,8.3,8.1,8.0,9.0,
+Yves_Saint_Laurent/La_Nuit_de_L_Homme_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/La_Nuit_de_L_Homme_Eau_de_Toilette,La Nuit de L'Homme,Yves Saint Laurent,2009.0,Eau de Toilette,men,8.4,5447,261,spicy-sweet,8.4,6.5,6.5,7.5,10.0,
+Giorgio_Armani/emporio-armani-stronger-with-you-intensely-1,https://www.parfumo.com/Perfumes/Giorgio_Armani/emporio-armani-stronger-with-you-intensely-1,Emporio Armani - Stronger With You Intensely,Giorgio Armani,2018.0,,men,8.3,5417,278,sweet-gourmand,8.3,8.3,8.1,7.3,11.0,
+Chanel/Bleu_de_Chanel_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Chanel/Bleu_de_Chanel_Eau_de_Parfum,Bleu de Chanel,Chanel,2014.0,Eau de Parfum,men,8.2,5957,299,fresh-citrusy,8.2,7.3,7.1,7.9,12.0,
+Tom_Ford/noir-extreme-eau-de-parfum,https://www.parfumo.com/Perfumes/Tom_Ford/noir-extreme-eau-de-parfum,Noir Extreme,Tom Ford,2015.0,Eau de Parfum,men,8.4,4567,226,sweet-gourmand,8.4,7.7,7.4,7.6,13.0,
+Dolce_Gabbana/the-one-for-men-eau-de-parfum-2015,https://www.parfumo.com/Perfumes/Dolce_Gabbana/the-one-for-men-eau-de-parfum-2015,The One for Men,Dolce & Gabbana,2015.0,Eau de Parfum,men,8.4,4702,212,sweet-spicy,8.4,6.4,6.3,7.8,14.0,
+Giorgio_Armani/Acqua_di_Gio_Profumo,https://www.parfumo.com/Perfumes/Giorgio_Armani/Acqua_di_Gio_Profumo,Acqua di Giò Profumo,Giorgio Armani,2015.0,Parfum,men,8.3,5081,289,aquatic-fresh,8.3,7.7,7.4,7.8,15.0,
+Hermes/Terre_d_Hermes_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Hermes/Terre_d_Hermes_Eau_de_Toilette,Terre d'Hermès,Hermès,2006.0,Eau de Toilette,men,8.1,5505,410,woody-earthy,8.1,7.6,7.3,7.6,16.0,
+Dior/dior-homme-parfum-2014,https://www.parfumo.com/Perfumes/Dior/dior-homme-parfum-2014,Dior Homme Parfum,Dior,2014.0,,men,8.7,3069,182,powdery-leathery,8.7,8.9,8.5,8.6,17.0,
+Chanel/Allure_Homme_Sport_Eau_Extrme,https://www.parfumo.com/Perfumes/Chanel/Allure_Homme_Sport_Eau_Extrme,Allure Homme Sport Eau Extrême,Chanel,2012.0,,men,8.3,4465,199,fresh-sweet,8.3,7.4,7.3,7.4,18.0,
+Guerlain/L_Homme_Ideal_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Guerlain/L_Homme_Ideal_Eau_de_Parfum,L'Homme Idéal,Guerlain,2016.0,Eau de Parfum,men,8.4,3828,185,sweet-gourmand,8.4,7.6,7.3,7.9,19.0,
+Chanel/Allure_Homme_Edition_Blanche_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Chanel/Allure_Homme_Edition_Blanche_Eau_de_Parfum,Allure Homme Édition Blanche,Chanel,2014.0,Eau de Parfum,men,8.5,3089,147,citrusy-fresh,8.5,6.9,6.8,7.7,20.0,
+Jean_Paul_Gaultier/le-male-elixir,https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/le-male-elixir,Le Mâle Elixir,Jean Paul Gaultier,2023.0,,men,8.2,3898,198,sweet-gourmand,8.2,8.6,8.3,8.4,21.0,
+Prada/Luna_Rossa_Black,https://www.parfumo.com/Perfumes/Prada/Luna_Rossa_Black,Luna Rossa Black,Prada,2018.0,,men,8.2,3637,164,sweet-powdery,8.2,7.3,7.0,7.5,22.0,
+Dior/sauvage-elixir,https://www.parfumo.com/Perfumes/Dior/sauvage-elixir,Sauvage Elixir,Dior,2021.0,,men,8.1,4368,224,spicy-woody,8.1,9.1,8.8,8.0,23.0,
+Amouage/reflection-45,https://www.parfumo.com/Perfumes/Amouage/reflection-45,Reflection 45,Amouage,2021.0,,men,8.8,2256,118,floral-powdery,8.8,8.7,7.8,9.2,24.0,
+Roja_Parfums/elysium-pour-homme-eau-de-parfum-1,https://www.parfumo.com/Perfumes/Roja_Parfums/elysium-pour-homme-eau-de-parfum-1,Elysium pour Homme,Roja Parfums,2017.0,Eau de Parfum,men,8.4,3231,160,fresh-citrusy,8.4,7.0,6.8,8.6,25.0,
+Afnan_Perfumes/turathi-blue,https://www.parfumo.com/Perfumes/Afnan_Perfumes/turathi-blue,Turathi (Blue),Afnan Perfumes,,,men,8.1,4046,249,citrusy-fresh,8.1,7.6,7.4,7.0,26.0,
+Clive_Christian/jump-up-and-kiss-me-hedonistic,https://www.parfumo.com/Perfumes/Clive_Christian/jump-up-and-kiss-me-hedonistic,Jump Up and Kiss Me Hedonistic,Clive Christian,2017.0,,men,8.9,1915,79,sweet-fruity,8.9,8.4,8.1,8.9,27.0,
+Chanel/Bleu_de_Chanel_Parfum,https://www.parfumo.com/Perfumes/Chanel/Bleu_de_Chanel_Parfum,Bleu de Chanel Parfum,Chanel,2018.0,,men,8.3,2971,132,woody-fresh,8.3,7.5,7.1,8.1,28.0,
+Amouage/Jubilation_25_for_Men,https://www.parfumo.com/Perfumes/Amouage/Jubilation_25_for_Men,Jubilation XXV Man,Amouage,2008.0,,men,8.4,2895,173,oriental-spicy,8.4,8.0,7.6,8.7,29.0,
+Dior/Sauvage_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Dior/Sauvage_Eau_de_Toilette,Sauvage,Dior,2015.0,Eau de Toilette,men,7.5,6797,378,fresh-spicy,7.5,7.8,7.7,7.7,30.0,
+Prada/L_Homme_Intense,https://www.parfumo.com/Perfumes/Prada/L_Homme_Intense,L'Homme Intense,Prada,2017.0,,men,8.4,2704,128,powdery-sweet,8.4,8.1,7.7,8.1,31.0,
+Parfums_de_Marly/Layton_Exclusif,https://www.parfumo.com/Perfumes/Parfums_de_Marly/Layton_Exclusif,Layton Exclusif,Parfums de Marly,2017.0,,men,8.3,2786,130,woody-spicy,8.3,8.5,8.3,8.5,32.0,
+Versace/Versace_pour_Homme_Dylan_Blue_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Versace/Versace_pour_Homme_Dylan_Blue_Eau_de_Toilette,Versace pour Homme Dylan Blue,Versace,2016.0,Eau de Toilette,men,7.6,4745,212,fresh-aquatic,7.6,7.2,7.0,7.8,33.0,
+Yves_Saint_Laurent/la-nuit-de-l-homme-bleu-electrique,https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/la-nuit-de-l-homme-bleu-electrique,La Nuit de L'Homme Bleu Électrique,Yves Saint Laurent,2021.0,,men,8.5,2145,83,spicy-sweet,8.5,7.2,7.0,7.8,34.0,
+Montblanc/Explorer,https://www.parfumo.com/Perfumes/Montblanc/Explorer,Explorer,Montblanc,2019.0,,men,7.8,4009,210,fresh-citrusy,7.8,7.0,6.8,7.5,35.0,
+Jean_Paul_Gaultier/Ultra_Male,https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/Ultra_Male,Ultra Mâle,Jean Paul Gaultier,2015.0,,men,7.9,3621,176,sweet-fruity,7.9,8.2,8.2,8.0,36.0,
+Jean_Paul_Gaultier/Le_Male_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/Le_Male_Eau_de_Toilette,Le Mâle,Jean Paul Gaultier,1995.0,Eau de Toilette,men,7.6,4983,311,sweet-spicy,7.6,7.6,7.4,7.8,37.0,
+Zara/sunrise-on-the-red-sand-dunes-eau-de-parfum,https://www.parfumo.com/Perfumes/Zara/sunrise-on-the-red-sand-dunes-eau-de-parfum,Sunrise on the Red Sand Dunes,Zara,2023.0,Eau de Parfum,men,8.0,3236,183,fresh-citrusy,8.0,6.5,6.5,6.5,38.0,
+Roja_Parfums/Elysium_pour_Homme_Parfum,https://www.parfumo.com/Perfumes/Roja_Parfums/Elysium_pour_Homme_Parfum,Elysium pour Homme,Roja Parfums,2017.0,Parfum,men,8.8,1514,63,citrusy-fresh,8.8,8.0,7.5,8.9,39.0,
+Valentino/valentino-uomo-intense-2016,https://www.parfumo.com/Perfumes/Valentino/valentino-uomo-intense-2016,Valentino Uomo Intense,Valentino,2016.0,,men,8.3,2344,92,powdery-sweet,8.3,8.2,8.0,8.4,40.0,
+Creed/Green_Irish_Tweed,https://www.parfumo.com/Perfumes/Creed/Green_Irish_Tweed,Green Irish Tweed,Creed,1985.0,,men,8.1,2793,178,green-fresh,8.1,7.5,7.2,8.2,41.0,
+Dior/dior-homme-original-2011-eau-de-toilette,https://www.parfumo.com/Perfumes/Dior/dior-homme-original-2011-eau-de-toilette,Dior Homme Original,Dior,2011.0,Eau de Toilette,men,8.5,1980,114,powdery-sweet,8.5,7.7,7.3,8.5,42.0,
+Parfums_de_Marly/Sedley,https://www.parfumo.com/Perfumes/Parfums_de_Marly/Sedley,Sedley,Parfums de Marly,2019.0,,men,8.1,2786,160,fresh-citrusy,8.1,7.1,6.9,8.4,43.0,
+Hugo_Boss/boss-bottled-absolu,https://www.parfumo.com/Perfumes/Hugo_Boss/boss-bottled-absolu,Boss Bottled Absolu,Hugo Boss,2024.0,,men,8.4,2059,124,spicy-sweet,8.4,8.6,8.4,7.6,44.0,
+Hermes/Terre_d_Hermes_Parfum,https://www.parfumo.com/Perfumes/Hermes/Terre_d_Hermes_Parfum,Terre d'Hermès,Hermès,2009.0,Parfum,men,8.2,2397,149,woody-earthy,8.2,8.0,7.5,7.7,45.0,
+Lalique/Encre_Noire_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Lalique/Encre_Noire_Eau_de_Toilette,Encre Noire,Lalique,2006.0,Eau de Toilette,men,7.7,3989,356,woody-earthy,7.7,7.7,7.2,8.0,46.0,
+Mercedes_Benz/club-black-eau-de-toilette,https://www.parfumo.com/Perfumes/Mercedes_Benz/club-black-eau-de-toilette,Club Black,Mercedes-Benz,2017.0,Eau de Toilette,men,8.2,2240,123,sweet-gourmand,8.2,7.8,7.5,6.5,47.0,
+Dior/Fahrenheit_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Dior/Fahrenheit_Eau_de_Toilette,Fahrenheit,Dior,1988.0,Eau de Toilette,men,7.8,3247,271,leathery-spicy,7.8,7.9,7.7,7.7,48.0,
+Versace/Eros_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Versace/Eros_Eau_de_Toilette,Eros,Versace,2012.0,Eau de Toilette,men,7.5,4902,226,sweet-fresh,7.5,7.5,7.5,8.0,49.0,
+Givenchy/gentleman-givenchy-reserve-privee,https://www.parfumo.com/Perfumes/Givenchy/gentleman-givenchy-reserve-privee,Gentleman Givenchy Réserve Privée,Givenchy,2022.0,,men,8.3,2122,105,sweet-powdery,8.3,7.9,7.5,7.9,50.0,
+Parfums_de_Marly/Percival,https://www.parfumo.com/Perfumes/Parfums_de_Marly/Percival,Percival,Parfums de Marly,2018.0,,men,7.9,2930,148,fresh-spicy,7.9,7.7,7.5,8.3,51.0,
+Yves_Saint_Laurent/Y_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/Y_Eau_de_Parfum,Y,Yves Saint Laurent,2018.0,Eau de Parfum,men,7.5,4516,208,fresh-sweet,7.5,7.6,7.4,7.5,52.0,
+Armaf/club-de-nuit-intense-man-eau-de-toilette,https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-intense-man-eau-de-toilette,Club de Nuit Intense Man,Armaf,2015.0,Eau de Toilette,men,7.5,4386,308,citrusy-smoky,7.5,8.1,8.0,6.3,53.0,
+Dior/Sauvage_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Dior/Sauvage_Eau_de_Parfum,Sauvage,Dior,2018.0,Eau de Parfum,men,7.7,3413,181,fresh-spicy,7.7,8.0,7.8,7.8,54.0,
+Giorgio_Armani/emporio-armani-stronger-with-you-absolutely,https://www.parfumo.com/Perfumes/Giorgio_Armani/emporio-armani-stronger-with-you-absolutely,Emporio Armani - Stronger With You Absolutely,Giorgio Armani,2021.0,,men,8.2,2070,89,sweet-gourmand,8.2,8.3,8.1,7.7,55.0,
+Parfums_de_Marly/haltane,https://www.parfumo.com/Perfumes/Parfums_de_Marly/haltane,Haltane,Parfums de Marly,2021.0,,men,8.2,2072,95,spicy-woody,8.2,8.3,8.0,8.4,56.0,
+Azzaro/the-most-wanted-parfum,https://www.parfumo.com/Perfumes/Azzaro/the-most-wanted-parfum,The Most Wanted Parfum,Azzaro,2022.0,,men,8.3,1880,115,sweet-spicy,8.3,7.9,7.7,7.9,57.0,
+Xerjoff/richwood,https://www.parfumo.com/Perfumes/Xerjoff/richwood,Richwood,Xerjoff,2010.0,,men,8.4,1671,87,woody-spicy,8.4,8.5,8.1,9.1,58.0,
+Guerlain/L_Instant_de_Guerlain_pour_Homme_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Guerlain/L_Instant_de_Guerlain_pour_Homme_Eau_de_Parfum,L'Instant de Guerlain pour Homme,Guerlain,2005.0,Eau de Parfum,men,8.3,1897,144,spicy-gourmand,8.3,8.4,7.7,7.7,59.0,
+Hermes/terre-d-hermes-eau-givree,https://www.parfumo.com/Perfumes/Hermes/terre-d-hermes-eau-givree,Terre d'Hermès Eau Givrée,Hermès,2022.0,,men,8.3,1837,106,citrusy-fresh,8.3,7.0,6.8,7.7,60.0,
+Giorgio_Armani/Acqua_di_Gio_pour_Homme_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Giorgio_Armani/Acqua_di_Gio_pour_Homme_Eau_de_Toilette,Acqua di Giò pour Homme,Giorgio Armani,1996.0,Eau de Toilette,men,7.8,3038,165,fresh-aquatic,7.8,6.3,6.3,7.1,61.0,
+Giorgio_Armani/acqua-di-gio-parfum,https://www.parfumo.com/Perfumes/Giorgio_Armani/acqua-di-gio-parfum,Acqua di Giò Parfum,Giorgio Armani,2023.0,,men,8.3,1849,95,aquatic-fresh,8.3,7.3,7.1,7.8,62.0,
+Chanel/Allure_Homme_Sport_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Chanel/Allure_Homme_Sport_Eau_de_Toilette,Allure Homme Sport,Chanel,2004.0,Eau de Toilette,men,7.9,2578,143,fresh-citrusy,7.9,7.0,6.8,7.2,63.0,
+Louis_Vuitton/L_Immensite,https://www.parfumo.com/Perfumes/Louis_Vuitton/L_Immensite,L'Immensité,Louis Vuitton,2018.0,,men,8.1,2132,118,fresh-citrusy,8.1,7.5,7.2,8.5,64.0,
+Versace/Eros_Flame,https://www.parfumo.com/Perfumes/Versace/Eros_Flame,Eros Flame,Versace,2018.0,,men,7.7,2988,136,sweet-spicy,7.7,7.7,7.5,8.0,65.0,
+Hugo_Boss/Boss_Bottled_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Hugo_Boss/Boss_Bottled_Eau_de_Toilette,Boss Bottled,Hugo Boss,1998.0,Eau de Toilette,men,7.4,4105,231,fresh-fruity,7.4,6.4,6.3,6.8,66.0,
+Chanel/Egoiste_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Chanel/Egoiste_Eau_de_Toilette,Égoïste,Chanel,1990.0,Eau de Toilette,men,8.1,2111,167,spicy-woody,8.1,8.0,7.6,7.3,67.0,
+arabiyat-prestige/marwa-eau-de-parfum,https://www.parfumo.com/Perfumes/arabiyat-prestige/marwa-eau-de-parfum,Marwa,Arabiyat Prestige,2025.0,Eau de Parfum,men,8.5,1466,133,fresh-citrusy,8.5,7.2,7.1,8.1,68.0,
+Jean_Paul_Gaultier/le-beau-le-parfum,https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/le-beau-le-parfum,Le Beau Le Parfum,Jean Paul Gaultier,2022.0,,men,8.0,2295,120,sweet-fruity,8.0,8.0,7.8,8.7,69.0,
+Chanel/Platinum_Egoiste_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Chanel/Platinum_Egoiste_Eau_de_Toilette,Platinum Égoïste,Chanel,1993.0,Eau de Toilette,men,8.1,1984,146,fresh-spicy,8.1,7.5,7.1,7.4,70.0,
+Rochas/Moustache_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Rochas/Moustache_Eau_de_Parfum,Moustache,Rochas,2018.0,Eau de Parfum,men,8.1,2071,102,spicy-sweet,8.1,7.3,7.0,8.1,71.0,
+Dior/Dior_Homme_Cologne_2013,https://www.parfumo.com/Perfumes/Dior/Dior_Homme_Cologne_2013,Dior Homme Cologne,Dior,2013.0,,men,8.3,1673,112,citrusy-fresh,8.3,5.9,5.8,8.1,72.0,
+Afnan_Perfumes/9pm,https://www.parfumo.com/Perfumes/Afnan_Perfumes/9pm,9pm,Afnan Perfumes,2015.0,,men,7.8,2515,115,sweet-fruity,7.8,8.2,8.0,6.9,73.0,
+Tom_Ford/beau-de-jour-eau-de-parfum,https://www.parfumo.com/Perfumes/Tom_Ford/beau-de-jour-eau-de-parfum,Beau de Jour,Tom Ford,2019.0,Eau de Parfum,men,8.2,1834,95,fougère-green,8.2,8.0,7.7,7.8,74.0,
+Roja_Parfums/Enigma_pour_Homme_Creation_E_pour_Homme_Parfum,https://www.parfumo.com/Perfumes/Roja_Parfums/Enigma_pour_Homme_Creation_E_pour_Homme_Parfum,Enigma pour Homme,Roja Parfums,2013.0,Parfum,men,8.7,1162,65,spicy-sweet,8.7,8.6,8.1,9.0,75.0,
+Chanel/Bleu_de_Chanel,https://www.parfumo.com/Perfumes/Chanel/Bleu_de_Chanel,Bleu de Chanel,Chanel,2010.0,Eau de Toilette,men,7.7,2861,186,fresh-citrusy,7.7,6.9,6.7,7.9,76.0,
+Atkinsons/oud-save-the-king-eau-de-parfum,https://www.parfumo.com/Perfumes/Atkinsons/oud-save-the-king-eau-de-parfum,Oud Save the King,Atkinsons,2013.0,Eau de Parfum,men,8.3,1633,92,sweet-woody,8.3,8.1,7.7,8.0,77.0,
+Dolce_Gabbana/Light_Blue_pour_Homme_Eau_Intense,https://www.parfumo.com/Perfumes/Dolce_Gabbana/Light_Blue_pour_Homme_Eau_Intense,Light Blue pour Homme Eau Intense,Dolce & Gabbana,2017.0,,men,7.6,2952,139,fresh-aquatic,7.6,7.0,6.8,7.3,78.0,
+Maison_Francis_Kurkdjian/masculin-pluriel,https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/masculin-pluriel,masculin Pluriel,Maison Francis Kurkdjian,2014.0,,men,8.1,1744,92,fresh-fougère,8.1,7.5,7.0,8.3,79.0,
+Givenchy/Gentleman_Givenchy_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Givenchy/Gentleman_Givenchy_Eau_de_Parfum,Gentleman Givenchy,Givenchy,2018.0,Eau de Parfum,men,8.0,1926,76,powdery-sweet,8.0,8.0,7.6,7.8,80.0,
+Davidoff/Cool_Water_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Davidoff/Cool_Water_Eau_de_Toilette,Cool Water,Davidoff,1988.0,Eau de Toilette,men,7.2,4242,298,fresh-aquatic,7.2,6.4,6.4,6.7,81.0,
+Amouage/Interlude_Man,https://www.parfumo.com/Perfumes/Amouage/Interlude_Man,Interlude Man,Amouage,2012.0,,men,7.8,2265,173,smoky-spicy,7.8,9.3,9.1,8.8,82.0,
+Nasomatto/Pardon,https://www.parfumo.com/Perfumes/Nasomatto/Pardon,Pardon,Nasomatto,2011.0,Extrait de Parfum,men,8.2,1567,92,woody-spicy,8.2,8.6,7.9,8.7,83.0,
+Missoni/missoni-wave,https://www.parfumo.com/Perfumes/Missoni/missoni-wave,Missoni Wave,Missoni,2020.0,,men,8.0,1907,122,fresh-aquatic,8.0,7.1,7.0,7.9,84.0,
+Viktor_Rolf/Spicebomb,https://www.parfumo.com/Perfumes/Viktor_Rolf/Spicebomb,Spicebomb,Viktor & Rolf,2012.0,,men,7.8,2253,140,spicy-sweet,7.8,7.5,7.4,7.9,85.0,
+Chanel/Antaeus_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Chanel/Antaeus_Eau_de_Toilette,Antaeus,Chanel,1981.0,Eau de Toilette,men,8.1,1630,167,spicy-animal,8.1,8.5,8.1,7.8,86.0,
+Jil_Sander/Sun_Men_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Jil_Sander/Sun_Men_Eau_de_Toilette,Sun Men,Jil Sander,2002.0,Eau de Toilette,men,7.5,2892,154,fresh-sweet,7.5,6.3,6.2,6.3,87.0,
+mugler/AMen_Pure_Havane,https://www.parfumo.com/Perfumes/mugler/AMen_Pure_Havane,A*Men Pure Havane,Mugler,2011.0,,men,8.3,1449,83,sweet-gourmand,8.3,8.1,7.8,6.5,88.0,
+Afnan_Perfumes/supremacy-collector-s-edition,https://www.parfumo.com/Perfumes/Afnan_Perfumes/supremacy-collector-s-edition,Supremacy Collector's Edition,Afnan Perfumes,2024.0,,men,8.2,1524,105,fruity-fresh,8.2,8.4,8.2,8.1,89.0,
+Maison_Francis_Kurkdjian/amyris-homme-extrait-de-parfum,https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/amyris-homme-extrait-de-parfum,Amyris Homme,Maison Francis Kurkdjian,2019.0,Extrait de Parfum,men,8.4,1276,48,fresh-sweet,8.4,7.9,7.4,8.2,90.0,
+Bentley/Bentley_for_Men_Intense,https://www.parfumo.com/Perfumes/Bentley/Bentley_for_Men_Intense,Bentley for Men Intense,Bentley,2013.0,,men,7.6,2650,195,spicy-woody,7.6,8.3,8.0,7.7,91.0,
+Lattafa/oud-for-glory,https://www.parfumo.com/Perfumes/Lattafa/oud-for-glory,Oud for Glory,Lattafa,,,men,7.5,2754,139,oriental-woody,7.5,8.1,7.9,8.0,92.0,
+Versace/Versace_pour_Homme,https://www.parfumo.com/Perfumes/Versace/Versace_pour_Homme,Versace pour Homme,Versace,2008.0,Eau de Toilette,men,7.8,2239,101,fresh-citrusy,7.8,6.3,6.3,7.6,93.0,
+Issey_Miyake/L_Eau_d_Issey_pour_Homme_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Issey_Miyake/L_Eau_d_Issey_pour_Homme_Eau_de_Toilette,L'Eau d'Issey pour Homme,Issey Miyake,1994.0,Eau de Toilette,men,7.7,2349,153,fresh-citrusy,7.7,7.0,6.7,7.1,94.0,
+pana-dora/aqua-de-dora,https://www.parfumo.com/Perfumes/pana-dora/aqua-de-dora,Aqua de Dora,Pana Dora,2021.0,,men,8.3,1290,78,fresh-citrusy,8.3,7.7,7.4,9.2,95.0,
+Gucci/guilty-elixir-de-parfum-pour-homme,https://www.parfumo.com/Perfumes/Gucci/guilty-elixir-de-parfum-pour-homme,Guilty Elixir de Parfum pour Homme,Gucci,2023.0,,men,8.2,1454,72,floral-sweet,8.2,8.6,8.3,7.0,96.0,
+Yves_Saint_Laurent/l-homme-eau-de-toilette,https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/l-homme-eau-de-toilette,L'Homme,Yves Saint Laurent,2006.0,Eau de Toilette,men,8.1,1625,81,fresh-spicy,8.1,6.3,6.0,7.5,97.0,
+Armaf/club-de-nuit-intense-man-limited-edition,https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-intense-man-limited-edition,Club de Nuit Intense Man Limited Edition,Armaf,,,men,8.2,1438,90,citrusy-smoky,8.2,8.4,8.2,7.1,98.0,
+Penhaligons/the-tragedy-of-lord-george-eau-de-parfum,https://www.parfumo.com/Perfumes/Penhaligons/the-tragedy-of-lord-george-eau-de-parfum,The Tragedy of Lord George,Penhaligon's,2016.0,Eau de Parfum,men,8.1,1577,81,spicy-woody,8.1,7.3,7.0,9.2,99.0,
+Amouage/Epic_Man,https://www.parfumo.com/Perfumes/Amouage/Epic_Man,Epic Man,Amouage,2009.0,,men,8.1,1615,104,spicy-woody,8.1,8.4,7.9,8.7,100.0,
+Dior/Hypnotic_Poison,https://www.parfumo.com/Perfumes/Dior/Hypnotic_Poison,Hypnotic Poison,Dior,1998.0,Eau de Toilette,women,8.0,2630,274,sweet-oriental,8.0,8.4,8.2,8.0,,1.0
+Guerlain/Mon_Guerlain,https://www.parfumo.com/Perfumes/Guerlain/Mon_Guerlain,Mon Guerlain,Guerlain,2017.0,Eau de Parfum,women,8.2,2232,178,sweet-floral,8.2,7.8,7.5,8.3,,2.0
+Parfums_de_Marly/Delina,https://www.parfumo.com/Perfumes/Parfums_de_Marly/Delina,Delina,Parfums de Marly,2017.0,Eau de Parfum,women,8.0,2637,199,floral-fruity,8.0,8.4,8.1,8.4,,3.0
+Editions_de_Parfum_Frederic_Malle/portrait-of-a-lady-eau-de-parfum,https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/portrait-of-a-lady-eau-de-parfum,Portrait of a Lady,Editions de Parfums Frédéric Malle,2010.0,Eau de Parfum,women,8.1,2079,146,floral-spicy,8.1,8.7,8.3,7.7,,4.0
+Parfums_de_Marly/Delina_Exclusif,https://www.parfumo.com/Perfumes/Parfums_de_Marly/Delina_Exclusif,Delina Exclusif,Parfums de Marly,2017.0,,women,8.2,1822,115,floral-sweet,8.2,8.8,8.5,8.6,,5.0
+Givenchy/l-interdit-eau-de-parfum-rouge,https://www.parfumo.com/Perfumes/Givenchy/l-interdit-eau-de-parfum-rouge,L'Interdit,Givenchy,2021.0,Eau de Parfum Rouge,women,8.3,1503,84,sweet-spicy,8.3,8.4,8.1,8.3,,6.0
+Narciso_Rodriguez/for-her-pure-musc-eau-de-parfum,https://www.parfumo.com/Perfumes/Narciso_Rodriguez/for-her-pure-musc-eau-de-parfum,For Her Pure Musc,Narciso Rodriguez,2019.0,Eau de Parfum,women,7.9,2016,134,creamy-floral,7.9,7.6,7.1,8.0,,7.0
+Kayali/vanilla-28-eau-de-parfum,https://www.parfumo.com/Perfumes/Kayali/vanilla-28-eau-de-parfum,Vanilla | 28,Kayali,2018.0,Eau de Parfum,women,8.0,1892,154,sweet-gourmand,8.0,7.4,7.1,7.8,,8.0
+Chanel/Coco_Mademoiselle,https://www.parfumo.com/Perfumes/Chanel/Coco_Mademoiselle,Coco Mademoiselle,Chanel,2001.0,Eau de Parfum,women,7.8,2132,152,floral-sweet,7.8,8.1,7.8,8.4,,9.0
+Guerlain/Shalimar,https://www.parfumo.com/Perfumes/Guerlain/Shalimar,Shalimar,Guerlain,1986.0,Eau de Parfum,women,8.0,1791,202,oriental-spicy,8.0,8.6,8.1,8.9,,10.0
+Yves_Saint_Laurent/libre-eau-de-parfum-intense,https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/libre-eau-de-parfum-intense,Libre,Yves Saint Laurent,2020.0,Eau de Parfum Intense,women,8.1,1472,84,sweet-floral,8.1,8.4,8.1,8.6,,11.0
+Guerlain/L_Instant_Magic,https://www.parfumo.com/Perfumes/Guerlain/L_Instant_Magic,L'Instant Magic,Guerlain,2007.0,Eau de Parfum,women,8.2,1382,117,powdery-floral,8.2,7.9,7.1,8.0,,12.0
+bdk_Parfums/rouge-smoking-eau-de-parfum,https://www.parfumo.com/Perfumes/bdk_Parfums/rouge-smoking-eau-de-parfum,Rouge Smoking,bdk Parfums,2018.0,Eau de Parfum,women,8.0,1660,94,sweet-fruity,8.0,7.6,7.2,8.1,,13.0
+Amouage/Sunshine,https://www.parfumo.com/Perfumes/Amouage/Sunshine,Sunshine Woman,Amouage,2014.0,,women,8.1,1442,83,sweet-fruity,8.1,8.2,7.6,8.5,,14.0
+Narciso_Rodriguez/For_Her_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Narciso_Rodriguez/For_Her_Eau_de_Toilette,For Her,Narciso Rodriguez,2003.0,Eau de Toilette,women,7.8,1862,142,floral-powdery,7.8,7.9,7.4,8.0,,15.0
+mugler/Alien,https://www.parfumo.com/Perfumes/mugler/Alien,Alien,Mugler,2005.0,Eau de Parfum,women,7.4,2814,264,floral-sweet,7.4,8.7,8.6,7.8,,16.0
+Burberry/goddess-eau-de-parfum,https://www.parfumo.com/Perfumes/Burberry/goddess-eau-de-parfum,Goddess,Burberry,2023.0,Eau de Parfum,women,7.8,1812,141,sweet-gourmand,7.8,7.4,7.0,7.9,,17.0
+casamorati/dama-bianca-eau-de-parfum,https://www.parfumo.com/Perfumes/casamorati/dama-bianca-eau-de-parfum,Dama Bianca,Casamorati,2012.0,Eau de Parfum,women,8.0,1479,104,sweet-floral,8.0,7.6,7.1,8.6,,18.0
+Kilian/Love,https://www.parfumo.com/Perfumes/Kilian/Love,Love Don't Be Shy,Kilian,2007.0,Perfume,women,7.7,1872,133,sweet-gourmand,7.7,7.9,7.6,8.3,,19.0
+Narciso_Rodriguez/for-her-musc-noir-rose,https://www.parfumo.com/Perfumes/Narciso_Rodriguez/for-her-musc-noir-rose,For Her Musc Noir Rose,Narciso Rodriguez,2022.0,,women,8.2,1164,71,floral-sweet,8.2,7.4,7.2,8.1,,20.0
+Yves_Saint_Laurent/libre-eau-de-parfum,https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/libre-eau-de-parfum,Libre,Yves Saint Laurent,2019.0,Eau de Parfum,women,7.5,2254,150,floral-sweet,7.5,7.8,7.6,8.3,,21.0
+Dior/Dior_Addict_2014,https://www.parfumo.com/Perfumes/Dior/Dior_Addict_2014,Dior Addict,Dior,2014.0,Eau de Parfum,women,8.3,1044,64,sweet-floral,8.3,8.4,8.0,8.2,,22.0
+Chanel/Coco,https://www.parfumo.com/Perfumes/Chanel/Coco,Coco,Chanel,1984.0,Eau de Parfum,women,8.4,956,78,spicy-oriental,8.4,8.7,8.2,8.6,,23.0
+Nishane/Hundred_Silent_Ways,https://www.parfumo.com/Perfumes/Nishane/Hundred_Silent_Ways,Hundred Silent Ways,Nishane,2016.0,Extrait de Parfum,women,8.0,1326,73,sweet-floral,8.0,8.1,7.8,7.9,,24.0
+Narciso_Rodriguez/Narciso_Eau_de_Parfum_Poudree,https://www.parfumo.com/Perfumes/Narciso_Rodriguez/Narciso_Eau_de_Parfum_Poudree,Narciso,Narciso Rodriguez,2016.0,Eau de Parfum Poudrée,women,7.9,1351,95,powdery-floral,7.9,7.8,7.3,8.2,,25.0
+Kenzo/Kenzo_Amour,https://www.parfumo.com/Perfumes/Kenzo/Kenzo_Amour,Kenzo Amour,Kenzo,2006.0,,women,8.2,1107,97,sweet-powdery,8.2,7.5,6.9,7.4,,26.0
+Guerlain/Mon_Guerlain_Eau_de_Parfum_Intense,https://www.parfumo.com/Perfumes/Guerlain/Mon_Guerlain_Eau_de_Parfum_Intense,Mon Guerlain,Guerlain,2019.0,Eau de Parfum Intense,women,8.4,910,49,sweet-floral,8.4,8.2,7.9,8.5,,27.0
+Jean_Paul_Gaultier/La_Belle,https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/La_Belle,La Belle,Jean Paul Gaultier,2019.0,,women,8.0,1274,96,sweet-fruity,8.0,8.2,8.0,8.7,,28.0
+Guerlain/Aqua_Allegoria_Mandarine_Basilic,https://www.parfumo.com/Perfumes/Guerlain/Aqua_Allegoria_Mandarine_Basilic,Aqua Allegoria Mandarine Basilic,Guerlain,2007.0,,women,7.9,1317,74,citrusy-fresh,7.9,6.0,5.8,8.4,,29.0
+Chloe/Chloe,https://www.parfumo.com/Perfumes/Chloe/Chloe,Chloé,Chloé,2007.0,Eau de Parfum,women,7.5,1809,177,floral-fresh,7.5,7.8,7.2,8.0,,30.0
+Jean_Paul_Gaultier/la-belle-le-parfum,https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/la-belle-le-parfum,La Belle Le Parfum,Jean Paul Gaultier,2021.0,,women,8.3,929,53,sweet-fruity,8.3,8.5,8.3,8.7,,31.0
+Parfums_de_Marly/delina-la-rosee,https://www.parfumo.com/Perfumes/Parfums_de_Marly/delina-la-rosee,Delina La Rosée,Parfums de Marly,2021.0,,women,8.1,1040,60,floral-fresh,8.1,7.8,7.4,8.8,,32.0
+Guerlain/l-heure-bleue-1912-l-heure-bleue-eau-de-parfum,https://www.parfumo.com/Perfumes/Guerlain/l-heure-bleue-1912-l-heure-bleue-eau-de-parfum,L'Heure Bleue 1912,Guerlain,,Eau de Parfum,women,8.3,903,107,floral-powdery,8.3,8.4,7.7,8.6,,33.0
+Yves_Saint_Laurent/Black_Opium,https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/Black_Opium,Black Opium,Yves Saint Laurent,2014.0,Eau de Parfum,women,7.2,2284,122,sweet-gourmand,7.2,7.5,7.3,7.5,,34.0
+Chanel/Les_Exclusifs_de_Chanel__Coromandel,https://www.parfumo.com/Perfumes/Chanel/Les_Exclusifs_de_Chanel__Coromandel,Coromandel,Chanel,2007.0,Eau de Toilette,women,8.3,889,83,woody-oriental,8.3,8.4,7.7,7.9,,35.0
+Yves_Saint_Laurent/Cinema_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/Cinema_Eau_de_Parfum,Cinéma,Yves Saint Laurent,2004.0,Eau de Parfum,women,8.0,1127,80,sweet-floral,8.0,7.6,6.9,8.2,,36.0
+Sol_de_Janeiro/cheirosa-62-brazilian-crush-cheirosa-62-perfume-mist,https://www.parfumo.com/Perfumes/Sol_de_Janeiro/cheirosa-62-brazilian-crush-cheirosa-62-perfume-mist,Cheirosa '62,Sol de Janeiro,2017.0,Perfume Mist,women,7.8,1341,76,sweet-gourmand,7.8,6.4,6.6,5.7,,37.0
+Carolina_Herrera/Good_Girl_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Carolina_Herrera/Good_Girl_Eau_de_Parfum,Good Girl,Carolina Herrera,2016.0,Eau de Parfum,women,7.5,1647,90,sweet-floral,7.5,7.7,7.5,7.3,,38.0
+Zadig__Voltaire/This_is_Her,https://www.parfumo.com/Perfumes/Zadig__Voltaire/This_is_Her,This Is Her!,Zadig & Voltaire,2016.0,,women,7.6,1599,144,creamy-sweet,7.6,7.8,7.5,7.1,,39.0
+Amouage/Memoir_Woman,https://www.parfumo.com/Perfumes/Amouage/Memoir_Woman,Memoir Woman,Amouage,2010.0,Eau de Parfum,women,8.3,821,69,spicy-oriental,8.3,8.8,8.4,8.6,,40.0
+Xerjoff/pikovaya-dama,https://www.parfumo.com/Perfumes/Xerjoff/pikovaya-dama,Pikovaya Dama,Xerjoff,2014.0,,women,8.1,950,57,floral-powdery,8.1,8.8,8.3,9.1,,41.0
+Dior/J_Adore,https://www.parfumo.com/Perfumes/Dior/J_Adore,J'adore,Dior,1999.0,Eau de Parfum,women,7.5,1614,113,floral-sweet,7.5,7.5,7.1,8.3,,42.0
+Balenciaga/Florabotanica,https://www.parfumo.com/Perfumes/Balenciaga/Florabotanica,Florabotanica,Balenciaga,2012.0,,women,7.9,1135,91,floral-fresh,7.9,7.8,7.1,8.3,,43.0
+Yves_Saint_Laurent/libre-le-parfum,https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/libre-le-parfum,Libre Le Parfum,Yves Saint Laurent,2022.0,,women,8.4,743,36,sweet-floral,8.4,8.5,8.2,8.7,,44.0
+Shiseido/Zen_2007_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Shiseido/Zen_2007_Eau_de_Parfum,Zen,Shiseido,2007.0,Eau de Parfum,women,7.8,1206,100,floral-fresh,7.8,7.2,6.7,6.5,,45.0
+Guerlain/Mitsouko,https://www.parfumo.com/Perfumes/Guerlain/Mitsouko,Mitsouko,Guerlain,,Eau de Parfum,women,8.0,982,117,chypre-spicy,8.0,8.3,7.7,8.5,,46.0
+Montblanc/signature,https://www.parfumo.com/Perfumes/Montblanc/signature,Signature,Montblanc,2020.0,Eau de Parfum,women,7.8,1178,89,creamy-sweet,7.8,7.4,7.0,8.1,,47.0
+Lattafa/eclaire,https://www.parfumo.com/Perfumes/Lattafa/eclaire,Eclaire,Lattafa,2024.0,,women,7.7,1256,147,sweet-gourmand,7.7,8.1,7.9,7.4,,48.0
+Guerlain/shalimar-l-essence,https://www.parfumo.com/Perfumes/Guerlain/shalimar-l-essence,Shalimar L'Essence,Guerlain,2025.0,,women,8.6,616,47,sweet-powdery,8.6,8.0,7.4,8.9,,49.0
+Tom_Ford/Noir_pour_Femme,https://www.parfumo.com/Perfumes/Tom_Ford/Noir_pour_Femme,Noir pour Femme,Tom Ford,2015.0,,women,8.4,707,33,sweet-oriental,8.4,8.1,7.7,7.8,,50.0
+Versace/Crystal_Noir_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Versace/Crystal_Noir_Eau_de_Parfum,Crystal Noir,Versace,2004.0,Eau de Parfum,women,8.0,955,81,creamy-floral,8.0,8.1,7.7,7.6,,51.0
+Dolce_Gabbana/light-blue-eau-de-toilette,https://www.parfumo.com/Perfumes/Dolce_Gabbana/light-blue-eau-de-toilette,Light Blue,Dolce & Gabbana,2001.0,Eau de Toilette,women,7.3,1801,137,fresh-citrusy,7.3,6.2,6.1,6.4,,52.0
+Yves_Saint_Laurent/black-opium-le-parfum,https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/black-opium-le-parfum,Black Opium Le Parfum,Yves Saint Laurent,2022.0,,women,8.4,673,37,sweet-gourmand,8.4,7.9,7.6,7.9,,53.0
+Chanel/Chance_Eau_Tendre_Eau_deToilette,https://www.parfumo.com/Perfumes/Chanel/Chance_Eau_Tendre_Eau_deToilette,Chance Eau Tendre,Chanel,2010.0,Eau de Toilette,women,8.0,955,66,floral-fresh,8.0,6.7,6.3,7.8,,54.0
+Prada/Infusion_d_Iris,https://www.parfumo.com/Perfumes/Prada/Infusion_d_Iris,Infusion d'Iris,Prada,2007.0,Eau de Parfum,women,7.9,990,78,powdery-floral,7.9,7.2,6.4,7.8,,55.0
+Lacoste/Lacoste_pour_Femme,https://www.parfumo.com/Perfumes/Lacoste/Lacoste_pour_Femme,Pour Femme,Lacoste,2003.0,Eau de Parfum,women,7.8,1037,85,floral-fresh,7.8,6.4,6.0,6.7,,56.0
+Chanel/No_5_Eau_Premiere,https://www.parfumo.com/Perfumes/Chanel/No_5_Eau_Premiere,N°5 Eau Première,Chanel,2008.0,,women,8.2,796,78,floral-powdery,8.2,7.6,6.8,8.5,,57.0
+mugler/Alien_Essence_Absolue,https://www.parfumo.com/Perfumes/mugler/Alien_Essence_Absolue,Alien Essence Absolue,Mugler,2012.0,,women,8.4,679,56,sweet-oriental,8.4,9.1,8.7,8.5,,58.0
+Chanel/Coco_Mademoiselle_Eau_de_Parfum_Intense,https://www.parfumo.com/Perfumes/Chanel/Coco_Mademoiselle_Eau_de_Parfum_Intense,Coco Mademoiselle,Chanel,2018.0,Eau de Parfum Intense,women,8.2,750,49,floral-sweet,8.2,8.3,7.9,8.7,,59.0
+Joop/Le_Bain,https://www.parfumo.com/Perfumes/Joop/Le_Bain,Le Bain,Joop!,1988.0,Eau de Parfum,women,7.6,1210,127,sweet-oriental,7.6,7.9,7.5,6.1,,60.0
+Guerlain/Mon_Precieux_Nectar,https://www.parfumo.com/Perfumes/Guerlain/Mon_Precieux_Nectar,Mon Précieux Nectar,Guerlain,2009.0,,women,8.3,686,45,sweet-floral,8.3,7.2,6.5,9.0,,61.0
+Chanel/Chance_Eau_Tendre_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Chanel/Chance_Eau_Tendre_Eau_de_Parfum,Chance Eau Tendre,Chanel,2019.0,Eau de Parfum,women,8.1,775,43,floral-fresh,8.1,7.0,6.8,8.1,,62.0
+Xerjoff/irisss,https://www.parfumo.com/Perfumes/Xerjoff/irisss,Irisss,Xerjoff,2007.0,,women,8.0,867,35,floral-powdery,8.0,7.8,7.4,9.1,,63.0
+Chanel/Coco_Noir,https://www.parfumo.com/Perfumes/Chanel/Coco_Noir,Coco Noir,Chanel,2012.0,Eau de Parfum,women,7.7,1041,83,floral-oriental,7.7,7.4,7.0,8.8,,64.0
+Chloe/Nomade,https://www.parfumo.com/Perfumes/Chloe/Nomade,Nomade,Chloé,2018.0,Eau de Parfum,women,7.6,1143,97,floral-fruity,7.6,7.7,7.2,8.1,,65.0
+Kilian/i-don-t-need-a-prince-by-my-side-to-be-a-princess,https://www.parfumo.com/Perfumes/Kilian/i-don-t-need-a-prince-by-my-side-to-be-a-princess,I Don't Need a Prince by My Side to Be a Princess,Kilian,2018.0,,women,8.2,713,41,sweet-gourmand,8.2,7.0,6.6,6.6,,66.0
+Ligne_St_Barth/Vanille_West_Indies,https://www.parfumo.com/Perfumes/Ligne_St_Barth/Vanille_West_Indies,Vanille West Indies,Ligne St Barth,2007.0,,women,8.3,678,54,sweet-gourmand,8.3,8.3,7.5,6.8,,67.0
+Jovoy/Remember_Me,https://www.parfumo.com/Perfumes/Jovoy/Remember_Me,Remember Me,Jovoy,2018.0,,women,8.0,808,60,sweet-spicy,8.0,7.5,7.0,7.8,,68.0
+Lattafa/angham-eau-de-parfum-1,https://www.parfumo.com/Perfumes/Lattafa/angham-eau-de-parfum-1,Angham,Lattafa,2024.0,Eau de Parfum,women,8.4,589,47,sweet-floral,8.4,7.6,7.3,7.9,,69.0
+Ariana_Grande/cloud-eau-de-parfum,https://www.parfumo.com/Perfumes/Ariana_Grande/cloud-eau-de-parfum,Cloud,Ariana Grande,2018.0,Eau de Parfum,women,7.3,1426,124,sweet-gourmand,7.3,7.5,7.2,6.3,,70.0
+Guerlain/Insolence_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Guerlain/Insolence_Eau_de_Parfum,Insolence,Guerlain,2008.0,Eau de Parfum,women,8.0,814,69,floral-powdery,8.0,8.4,8.1,8.1,,71.0
+Dolce_Gabbana/l-imperatrice,https://www.parfumo.com/Perfumes/Dolce_Gabbana/l-imperatrice,L'Impératrice,Dolce & Gabbana,2009.0,,women,7.5,1270,102,fruity-fresh,7.5,6.4,6.2,7.2,,72.0
+Chanel/No_5,https://www.parfumo.com/Perfumes/Chanel/No_5,N°5,Chanel,1921.0,Parfum,women,7.4,1336,144,floral-powdery,7.4,8.3,7.8,8.4,,73.0
+Jean_Paul_Gaultier/Jean_Paul_Gaultier_Classique,https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/Jean_Paul_Gaultier_Classique,Classique,Jean Paul Gaultier,1993.0,Eau de Toilette,women,7.6,1096,94,floral-sweet,7.6,8.3,8.0,8.4,,74.0
+Givenchy/L_Interdit_2018,https://www.parfumo.com/Perfumes/Givenchy/L_Interdit_2018,L'Interdit,Givenchy,2018.0,Eau de Parfum,women,7.6,1052,60,floral-sweet,7.6,8.1,7.9,7.7,,75.0
+Dior/Pure_Poison,https://www.parfumo.com/Perfumes/Dior/Pure_Poison,Pure Poison,Dior,2004.0,,women,7.8,927,73,floral-fresh,7.8,7.8,7.3,8.4,,76.0
+Chanel/N19_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Chanel/N19_Eau_de_Parfum,N°19,Chanel,1971.0,Eau de Parfum,women,8.5,514,44,green-floral,8.5,8.0,7.3,8.4,,77.0
+Yves_Saint_Laurent/Manifesto_L_Elixir,https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/Manifesto_L_Elixir,Manifesto L'Elixir,Yves Saint Laurent,2013.0,,women,8.5,547,25,sweet-oriental,8.5,8.6,8.2,8.6,,78.0
+Dolce_Gabbana/Light_Blue_Eau_Intense,https://www.parfumo.com/Perfumes/Dolce_Gabbana/Light_Blue_Eau_Intense,Light Blue Eau Intense,Dolce & Gabbana,2017.0,,women,7.9,848,49,fresh-citrusy,7.9,7.1,6.8,7.3,,79.0
+Guerlain/gourmand-coquin,https://www.parfumo.com/Perfumes/Guerlain/gourmand-coquin,Gourmand Coquin,Guerlain,2008.0,,women,8.4,581,31,gourmand-sweet,8.4,8.2,7.4,8.4,,80.0
+Bottega_Veneta/Bottega_Veneta,https://www.parfumo.com/Perfumes/Bottega_Veneta/Bottega_Veneta,Bottega Veneta,Bottega Veneta,2011.0,Eau de Parfum,women,7.9,827,75,leathery-powdery,7.9,7.7,6.7,8.0,,81.0
+Guerlain/Shalimar_Parfum_Initial,https://www.parfumo.com/Perfumes/Guerlain/Shalimar_Parfum_Initial,Shalimar Parfum Initial,Guerlain,2011.0,,women,8.1,694,74,powdery-oriental,8.1,8.2,7.5,9.1,,82.0
+Parfums_de_Marly/Meliora,https://www.parfumo.com/Perfumes/Parfums_de_Marly/Meliora,Meliora,Parfums de Marly,2012.0,,women,7.8,865,46,fruity-floral,7.8,7.3,6.9,8.7,,83.0
+Chanel/Chance_Eau_Fraiche_Eau_de_Toilette,https://www.parfumo.com/Perfumes/Chanel/Chance_Eau_Fraiche_Eau_de_Toilette,Chance Eau Fraîche,Chanel,2007.0,Eau de Toilette,women,7.7,935,69,fresh-citrusy,7.7,7.0,6.5,7.7,,84.0
+The_Merchant_Of_Venice/La_Fenice_pour_Femme,https://www.parfumo.com/Perfumes/The_Merchant_Of_Venice/La_Fenice_pour_Femme,La Fenice pour Femme,The Merchant Of Venice,2016.0,,women,8.2,647,27,sweet-floral,8.2,7.6,7.1,8.6,,85.0
+Giorgio_Armani/emporio-armani-power-of-you,https://www.parfumo.com/Perfumes/Giorgio_Armani/emporio-armani-power-of-you,Emporio Armani - Power of You,Giorgio Armani,2026.0,,women,7.8,853,88,fruity-sweet,7.8,7.5,7.2,7.6,,86.0
+Guerlain/Jicky,https://www.parfumo.com/Perfumes/Guerlain/Jicky,Jicky,Guerlain,,Eau de Parfum,women,8.0,746,70,spicy-animal,8.0,7.6,6.8,8.2,,87.0
+Narciso_Rodriguez/for-her-musc-noir,https://www.parfumo.com/Perfumes/Narciso_Rodriguez/for-her-musc-noir,For Her Musc Noir,Narciso Rodriguez,2021.0,,women,7.9,800,46,fruity-floral,7.9,7.1,6.7,8.1,,88.0
+Lancome/La_Nuit_Tresor__la_Folie,https://www.parfumo.com/Perfumes/Lancome/La_Nuit_Tresor__la_Folie,La Nuit Trésor à la Folie,Lancôme,2018.0,,women,8.2,619,41,sweet-fruity,8.2,8.1,7.8,8.7,,89.0
+Parfums_de_Marly/oriana,https://www.parfumo.com/Perfumes/Parfums_de_Marly/oriana,Oriana,Parfums de Marly,2021.0,,women,7.6,980,65,sweet-fruity,7.6,7.5,7.2,8.5,,90.0
+Dolce_Gabbana/devotion-eau-de-parfum,https://www.parfumo.com/Perfumes/Dolce_Gabbana/devotion-eau-de-parfum,Devotion,Dolce & Gabbana,2023.0,Eau de Parfum,women,7.5,1078,101,sweet-gourmand,7.5,7.4,7.1,8.2,,91.0
+Dior/Dior_Addict,https://www.parfumo.com/Perfumes/Dior/Dior_Addict,Dior Addict,Dior,2002.0,Eau de Parfum,women,8.3,588,73,oriental-sweet,8.3,8.8,8.5,8.0,,92.0
+Versace/Versense,https://www.parfumo.com/Perfumes/Versace/Versense,Versense,Versace,2009.0,,women,7.8,867,55,fresh-citrusy,7.8,6.5,6.2,7.8,,93.0
+Viktor_Rolf/Flowerbomb,https://www.parfumo.com/Perfumes/Viktor_Rolf/Flowerbomb,Flowerbomb,Viktor & Rolf,2004.0,Eau de Parfum,women,7.4,1243,105,sweet-floral,7.4,7.7,7.3,7.9,,94.0
+Amouage/Honour_Woman,https://www.parfumo.com/Perfumes/Amouage/Honour_Woman,Honour Woman,Amouage,2011.0,Eau de Parfum,women,7.9,764,53,floral-fresh,7.9,7.9,7.3,8.5,,95.0
+Amouage/Lilac_Love_Eau_de_Parfum,https://www.parfumo.com/Perfumes/Amouage/Lilac_Love_Eau_de_Parfum,Lilac Love,Amouage,2016.0,Eau de Parfum,women,7.9,781,47,floral-powdery,7.9,8.1,7.6,8.6,,96.0
+Valentino/Valentino_Donna_Born_In_Roma,https://www.parfumo.com/Perfumes/Valentino/Valentino_Donna_Born_In_Roma,Valentino Donna Born In Roma,Valentino,2019.0,Eau de Parfum,women,7.5,1066,54,sweet-fruity,7.5,7.3,7.2,8.1,,97.0
+Amouage/Dia_for_Women,https://www.parfumo.com/Perfumes/Amouage/Dia_for_Women,Dia Woman,Amouage,2002.0,Eau de Parfum,women,7.9,794,59,floral-powdery,7.9,8.2,7.6,8.4,,98.0
+Penhaligons/changing-constance-eau-de-parfum,https://www.parfumo.com/Perfumes/Penhaligons/changing-constance-eau-de-parfum,Changing Constance,Penhaligon's,2018.0,Eau de Parfum,women,8.1,654,31,sweet-spicy,8.1,6.3,6.1,8.8,,99.0
+Guerlain/Apres_L_ondee,https://www.parfumo.com/Perfumes/Guerlain/Apres_L_ondee,Après L'Ondée,Guerlain,1906.0,Eau de Toilette,women,8.2,633,44,floral-powdery,8.2,6.4,5.9,8.3,,100.0
